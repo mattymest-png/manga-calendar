@@ -59,7 +59,8 @@
       ],
       "format": "both",
       "status": "ongoing",
-      "amazonQuery": "Dandadan manga volume"
+      "amazonQuery": "Dandadan manga volume",
+      "coverImage": "https://dw9to29mmj727.cloudfront.net/products/1974769097.jpg"
     },
     {
       "slug": "sakamoto-days",
@@ -71,7 +72,8 @@
       ],
       "format": "both",
       "status": "ongoing",
-      "amazonQuery": "Sakamoto Days manga volume"
+      "amazonQuery": "Sakamoto Days manga volume",
+      "coverImage": "https://dw9to29mmj727.cloudfront.net/products/1974768511.jpg"
     },
     {
       "slug": "blue-box",
@@ -83,8 +85,7 @@
       ],
       "format": "both",
       "status": "ongoing",
-      "amazonQuery": "Blue Box manga volume",
-      "coverImage": "https://dw9to29mmj727.cloudfront.net/products/1974768392.jpg"
+      "amazonQuery": "Blue Box manga volume"
     },
     {
       "slug": "kagurabachi",
@@ -96,8 +97,7 @@
       ],
       "format": "both",
       "status": "ongoing",
-      "amazonQuery": "Kagurabachi manga volume",
-      "coverImage": "https://dw9to29mmj727.cloudfront.net/products/1974768457.jpg"
+      "amazonQuery": "Kagurabachi manga volume"
     },
     {
       "slug": "vinland-saga",
@@ -133,7 +133,8 @@
       ],
       "format": "both",
       "status": "ongoing",
-      "amazonQuery": "Frieren Beyond Journeys End manga volume"
+      "amazonQuery": "Frieren Beyond Journeys End manga volume",
+      "coverImage": "https://dw9to29mmj727.cloudfront.net/products/1974769143.jpg"
     },
     {
       "slug": "wind-breaker",
@@ -168,8 +169,7 @@
       ],
       "format": "both",
       "status": "ongoing",
-      "amazonQuery": "Akane-banashi manga volume",
-      "coverImage": "https://dw9to29mmj727.cloudfront.net/products/1974766500.jpg"
+      "amazonQuery": "Akane-banashi manga volume"
     },
     {
       "slug": "oshi-no-ko",
@@ -181,8 +181,7 @@
       ],
       "format": "both",
       "status": "ongoing",
-      "amazonQuery": "Oshi no Ko manga volume",
-      "coverImage": "https://images.yenpress.com/imgs/9798855439687.jpg?w=171&h=257&type=books&v=20261012050001&s=6f64f70cfa3d0620cfd15a190c7c4da5"
+      "amazonQuery": "Oshi no Ko manga volume"
     },
     {
       "slug": "made-in-abyss",
@@ -5486,28 +5485,244 @@
       "amazonQuery": "The Villainous Noble is Way Too Fond of MILF Heroines manga volume"
     },
     {
-      "slug": "colette-decides-to-die",
-      "title": "Colette Decides to Die",
+      "slug": "a-star-brighter-than-the-sun",
+      "title": "A Star Brighter than the Sun",
       "publisher": "viz",
       "genre": [
         "Manga"
       ],
       "format": "both",
       "status": "ongoing",
-      "amazonQuery": "Colette Decides to Die manga volume",
-      "coverImage": "https://dw9to29mmj727.cloudfront.net/products/1974765504.jpg"
+      "amazonQuery": "A Star Brighter than the Sun manga volume",
+      "coverImage": "https://dw9to29mmj727.cloudfront.net/products/1974765571.jpg"
     },
     {
-      "slug": "daydream-darling",
-      "title": "Daydream Darling",
+      "slug": "blue-exorcist",
+      "title": "Blue Exorcist",
       "publisher": "viz",
       "genre": [
         "Manga"
       ],
       "format": "both",
       "status": "ongoing",
-      "amazonQuery": "Daydream Darling manga volume",
-      "coverImage": "https://dw9to29mmj727.cloudfront.net/products/1974716902.jpg"
+      "amazonQuery": "Blue Exorcist manga volume",
+      "coverImage": "https://dw9to29mmj727.cloudfront.net/products/1974769089.jpg"
+    },
+    {
+      "slug": "ichi-the-witch",
+      "title": "Ichi the Witch",
+      "publisher": "viz",
+      "genre": [
+        "Manga"
+      ],
+      "format": "both",
+      "status": "ongoing",
+      "amazonQuery": "Ichi the Witch manga volume",
+      "coverImage": "https://dw9to29mmj727.cloudfront.net/products/1974769100.jpg"
+    },
+    {
+      "slug": "i-m-no-angel",
+      "title": "I’m No Angel",
+      "publisher": "viz",
+      "genre": [
+        "Manga"
+      ],
+      "format": "both",
+      "status": "ongoing",
+      "amazonQuery": "I’m No Angel manga volume",
+      "coverImage": "https://dw9to29mmj727.cloudfront.net/products/1974765555.jpg"
+    },
+    {
+      "slug": "kill-blue",
+      "title": "Kill Blue",
+      "publisher": "viz",
+      "genre": [
+        "Manga"
+      ],
+      "format": "both",
+      "status": "ongoing",
+      "amazonQuery": "Kill Blue manga volume",
+      "coverImage": "https://dw9to29mmj727.cloudfront.net/products/197476575X.jpg"
+    },
+    {
+      "slug": "pink-candy-kiss",
+      "title": "Pink Candy Kiss",
+      "publisher": "viz",
+      "genre": [
+        "Manga"
+      ],
+      "format": "both",
+      "status": "ongoing",
+      "amazonQuery": "Pink Candy Kiss manga volume",
+      "coverImage": "https://dw9to29mmj727.cloudfront.net/products/1974769054.jpg"
+    },
+    {
+      "slug": "shinobi-undercover",
+      "title": "Shinobi Undercover",
+      "publisher": "viz",
+      "genre": [
+        "Manga"
+      ],
+      "format": "both",
+      "status": "ongoing",
+      "amazonQuery": "Shinobi Undercover manga volume",
+      "coverImage": "https://dw9to29mmj727.cloudfront.net/products/1974766578.jpg"
+    },
+    {
+      "slug": "the-bugle-call-song-of-war",
+      "title": "The Bugle Call: Song of War",
+      "publisher": "viz",
+      "genre": [
+        "Manga"
+      ],
+      "format": "both",
+      "status": "ongoing",
+      "amazonQuery": "The Bugle Call: Song of War manga volume",
+      "coverImage": "https://dw9to29mmj727.cloudfront.net/products/1974765598.jpg"
+    },
+    {
+      "slug": "vampire-knight-memories",
+      "title": "Vampire Knight: Memories",
+      "publisher": "viz",
+      "genre": [
+        "Manga"
+      ],
+      "format": "both",
+      "status": "ongoing",
+      "amazonQuery": "Vampire Knight: Memories manga volume",
+      "coverImage": "https://dw9to29mmj727.cloudfront.net/products/1974769070.jpg"
+    },
+    {
+      "slug": "fly-me-to-the-moon",
+      "title": "Fly Me to the Moon",
+      "publisher": "viz",
+      "genre": [
+        "Manga"
+      ],
+      "format": "both",
+      "status": "ongoing",
+      "amazonQuery": "Fly Me to the Moon manga volume",
+      "coverImage": "https://dw9to29mmj727.cloudfront.net/products/1974769135.jpg"
+    },
+    {
+      "slug": "minecraft-the-manga",
+      "title": "Minecraft: The Manga",
+      "publisher": "viz",
+      "genre": [
+        "Manga"
+      ],
+      "format": "both",
+      "status": "ongoing",
+      "amazonQuery": "Minecraft: The Manga manga volume",
+      "coverImage": "https://dw9to29mmj727.cloudfront.net/products/1974763129.jpg"
+    },
+    {
+      "slug": "rai-rai-rai",
+      "title": "Rai Rai Rai",
+      "publisher": "viz",
+      "genre": [
+        "Manga"
+      ],
+      "format": "both",
+      "status": "ongoing",
+      "amazonQuery": "Rai Rai Rai manga volume",
+      "coverImage": "https://dw9to29mmj727.cloudfront.net/products/1974769631.jpg"
+    },
+    {
+      "slug": "rainbows-after-storms",
+      "title": "Rainbows After Storms",
+      "publisher": "viz",
+      "genre": [
+        "Manga"
+      ],
+      "format": "both",
+      "status": "ongoing",
+      "amazonQuery": "Rainbows After Storms manga volume",
+      "coverImage": "https://dw9to29mmj727.cloudfront.net/products/1974765628.jpg"
+    },
+    {
+      "slug": "tsumiki-ogami-s-not-so-ordinary-life",
+      "title": "Tsumiki Ogami’s Not-So-Ordinary Life",
+      "publisher": "viz",
+      "genre": [
+        "Manga"
+      ],
+      "format": "both",
+      "status": "ongoing",
+      "amazonQuery": "Tsumiki Ogami’s Not-So-Ordinary Life manga volume",
+      "coverImage": "https://dw9to29mmj727.cloudfront.net/products/1974769151.jpg"
+    },
+    {
+      "slug": "yakuza-vs-cat",
+      "title": "Yakuza vs. Cat",
+      "publisher": "viz",
+      "genre": [
+        "Manga"
+      ],
+      "format": "both",
+      "status": "ongoing",
+      "amazonQuery": "Yakuza vs. Cat manga volume",
+      "coverImage": "https://dw9to29mmj727.cloudfront.net/products/1974769410.jpg"
+    },
+    {
+      "slug": "cosmos",
+      "title": "Cosmos",
+      "publisher": "viz",
+      "genre": [
+        "Manga"
+      ],
+      "format": "both",
+      "status": "ongoing",
+      "amazonQuery": "Cosmos manga volume",
+      "coverImage": "https://dw9to29mmj727.cloudfront.net/products/1974766454.jpg"
+    },
+    {
+      "slug": "dragon-quest-the-adventure-of-dai",
+      "title": "Dragon Quest: The Adventure of Dai",
+      "publisher": "viz",
+      "genre": [
+        "Manga"
+      ],
+      "format": "both",
+      "status": "ongoing",
+      "amazonQuery": "Dragon Quest: The Adventure of Dai manga volume",
+      "coverImage": "https://dw9to29mmj727.cloudfront.net/products/197476558X.jpg"
+    },
+    {
+      "slug": "fool-night",
+      "title": "Fool Night",
+      "publisher": "viz",
+      "genre": [
+        "Manga"
+      ],
+      "format": "both",
+      "status": "ongoing",
+      "amazonQuery": "Fool Night manga volume",
+      "coverImage": "https://dw9to29mmj727.cloudfront.net/products/1974765911.jpg"
+    },
+    {
+      "slug": "haikyu-3-in-1-edition",
+      "title": "Haikyu!! (3-in-1 Edition)",
+      "publisher": "viz",
+      "genre": [
+        "Manga"
+      ],
+      "format": "both",
+      "status": "ongoing",
+      "amazonQuery": "Haikyu!! (3-in-1 Edition) manga volume",
+      "coverImage": "https://dw9to29mmj727.cloudfront.net/products/1974765601.jpg"
+    },
+    {
+      "slug": "magilumiere-magical-girls-inc",
+      "title": "Magilumiere Magical Girls Inc.",
+      "publisher": "viz",
+      "genre": [
+        "Manga"
+      ],
+      "format": "both",
+      "status": "ongoing",
+      "amazonQuery": "Magilumiere Magical Girls Inc. manga volume",
+      "coverImage": "https://dw9to29mmj727.cloudfront.net/products/1974763188.jpg"
     },
     {
       "slug": "mission-yozakura-family",
@@ -5519,654 +5734,571 @@
       "format": "both",
       "status": "ongoing",
       "amazonQuery": "Mission: Yozakura Family manga volume",
-      "coverImage": "https://dw9to29mmj727.cloudfront.net/products/1974765458.jpg"
+      "coverImage": "https://dw9to29mmj727.cloudfront.net/products/197476561X.jpg"
     },
     {
-      "slug": "prince-freya",
-      "title": "Prince Freya",
+      "slug": "snowball-earth",
+      "title": "Snowball Earth",
       "publisher": "viz",
       "genre": [
         "Manga"
       ],
       "format": "both",
       "status": "ongoing",
-      "amazonQuery": "Prince Freya manga volume",
-      "coverImage": "https://dw9to29mmj727.cloudfront.net/products/1974769062.jpg"
+      "amazonQuery": "Snowball Earth manga volume",
+      "coverImage": "https://dw9to29mmj727.cloudfront.net/products/1974769194.jpg"
     },
     {
-      "slug": "shiba-inu-rooms",
-      "title": "Shiba Inu Rooms",
+      "slug": "trillion-game",
+      "title": "Trillion Game",
       "publisher": "viz",
       "genre": [
         "Manga"
       ],
       "format": "both",
       "status": "ongoing",
-      "amazonQuery": "Shiba Inu Rooms manga volume",
-      "coverImage": "https://dw9to29mmj727.cloudfront.net/products/1974766829.jpg"
+      "amazonQuery": "Trillion Game manga volume",
+      "coverImage": "https://dw9to29mmj727.cloudfront.net/products/1974769208.jpg"
     },
     {
-      "slug": "skip-beat",
-      "title": "Skip・Beat!",
+      "slug": "zom-100-bucket-list-of-the-dead",
+      "title": "Zom 100: Bucket List of the Dead",
       "publisher": "viz",
       "genre": [
         "Manga"
       ],
       "format": "both",
       "status": "ongoing",
-      "amazonQuery": "Skip・Beat! manga volume",
-      "coverImage": "https://dw9to29mmj727.cloudfront.net/products/1974768988.jpg"
+      "amazonQuery": "Zom 100: Bucket List of the Dead manga volume",
+      "coverImage": "https://dw9to29mmj727.cloudfront.net/products/1974768694.jpg"
     },
     {
-      "slug": "tamon-s-b-side",
-      "title": "Tamon’s B-Side",
-      "publisher": "viz",
-      "genre": [
-        "Manga"
-      ],
-      "format": "both",
-      "status": "ongoing",
-      "amazonQuery": "Tamon’s B-Side manga volume",
-      "coverImage": "https://dw9to29mmj727.cloudfront.net/products/1974766667.jpg"
-    },
-    {
-      "slug": "the-elusive-samurai",
-      "title": "The Elusive Samurai",
-      "publisher": "viz",
-      "genre": [
-        "Manga"
-      ],
-      "format": "both",
-      "status": "ongoing",
-      "amazonQuery": "The Elusive Samurai manga volume",
-      "coverImage": "https://dw9to29mmj727.cloudfront.net/products/1974768422.jpg"
-    },
-    {
-      "slug": "the-seaside-where-dragon-boys-dwell",
-      "title": "The Seaside Where Dragon Boys Dwell",
-      "publisher": "viz",
-      "genre": [
-        "Manga"
-      ],
-      "format": "both",
-      "status": "ongoing",
-      "amazonQuery": "The Seaside Where Dragon Boys Dwell manga volume",
-      "coverImage": "https://dw9to29mmj727.cloudfront.net/products/1974769240.jpg"
-    },
-    {
-      "slug": "albus-changes-the-world",
-      "title": "Albus Changes the World",
-      "publisher": "viz",
-      "genre": [
-        "Manga"
-      ],
-      "format": "both",
-      "status": "ongoing",
-      "amazonQuery": "Albus Changes the World manga volume",
-      "coverImage": "https://dw9to29mmj727.cloudfront.net/products/1974769437.jpg"
-    },
-    {
-      "slug": "kakuriyo-bed-breakfast-for-spirits",
-      "title": "Kakuriyo: Bed & Breakfast for Spirits",
-      "publisher": "viz",
-      "genre": [
-        "Manga"
-      ],
-      "format": "both",
-      "status": "ongoing",
-      "amazonQuery": "Kakuriyo: Bed & Breakfast for Spirits manga volume",
-      "coverImage": "https://dw9to29mmj727.cloudfront.net/products/1974768619.jpg"
-    },
-    {
-      "slug": "mao",
-      "title": "Mao",
-      "publisher": "viz",
-      "genre": [
-        "Manga"
-      ],
-      "format": "both",
-      "status": "ongoing",
-      "amazonQuery": "Mao manga volume",
-      "coverImage": "https://dw9to29mmj727.cloudfront.net/products/1974768627.jpg"
-    },
-    {
-      "slug": "pok-mon-adventures-red-and-blue-deluxe-edition",
-      "title": "Pokémon Adventures: Red and Blue, Deluxe Edition",
-      "publisher": "viz",
-      "genre": [
-        "Manga"
-      ],
-      "format": "both",
-      "status": "ongoing",
-      "amazonQuery": "Pokémon Adventures: Red and Blue, Deluxe Edition manga volume",
-      "coverImage": "https://dw9to29mmj727.cloudfront.net/products/1974769380.png"
-    },
-    {
-      "slug": "seraph-of-the-end",
-      "title": "Seraph of the End",
-      "publisher": "viz",
-      "genre": [
-        "Manga"
-      ],
-      "format": "both",
-      "status": "ongoing",
-      "amazonQuery": "Seraph of the End manga volume",
-      "coverImage": "https://dw9to29mmj727.cloudfront.net/products/1974768538.jpg"
-    },
-    {
-      "slug": "the-marshal-king",
-      "title": "The Marshal King",
-      "publisher": "viz",
-      "genre": [
-        "Manga"
-      ],
-      "format": "both",
-      "status": "ongoing",
-      "amazonQuery": "The Marshal King manga volume",
-      "coverImage": "https://dw9to29mmj727.cloudfront.net/products/1974716880.jpg"
-    },
-    {
-      "slug": "after-god",
-      "title": "After God",
-      "publisher": "viz",
-      "genre": [
-        "Manga"
-      ],
-      "format": "both",
-      "status": "ongoing",
-      "amazonQuery": "After God manga volume",
-      "coverImage": "https://dw9to29mmj727.cloudfront.net/products/1974768635.jpg"
-    },
-    {
-      "slug": "assassin-s-creed-shadows-tales-of-iga",
-      "title": "Assassin’s Creed Shadows: Tales of Iga",
-      "publisher": "viz",
-      "genre": [
-        "Manga"
-      ],
-      "format": "both",
-      "status": "ongoing",
-      "amazonQuery": "Assassin’s Creed Shadows: Tales of Iga manga volume",
-      "coverImage": "https://dw9to29mmj727.cloudfront.net/products/1974716392.jpg"
-    },
-    {
-      "slug": "centuria",
-      "title": "Centuria",
-      "publisher": "viz",
-      "genre": [
-        "Manga"
-      ],
-      "format": "both",
-      "status": "ongoing",
-      "amazonQuery": "Centuria manga volume",
-      "coverImage": "https://dw9to29mmj727.cloudfront.net/products/1974765547.jpg"
-    },
-    {
-      "slug": "hunter-x-hunter-3-in-1-edition",
-      "title": "Hunter x Hunter (3-in-1 Edition)",
-      "publisher": "viz",
-      "genre": [
-        "Manga"
-      ],
-      "format": "both",
-      "status": "ongoing",
-      "amazonQuery": "Hunter x Hunter (3-in-1 Edition) manga volume",
-      "coverImage": "https://dw9to29mmj727.cloudfront.net/products/1974765482.jpg"
-    },
-    {
-      "slug": "maid-to-skate",
-      "title": "Maid to Skate",
-      "publisher": "viz",
-      "genre": [
-        "Manga"
-      ],
-      "format": "both",
-      "status": "ongoing",
-      "amazonQuery": "Maid to Skate manga volume",
-      "coverImage": "https://dw9to29mmj727.cloudfront.net/products/1974769372.jpg"
-    },
-    {
-      "slug": "the-way-of-the-househusband",
-      "title": "The Way of the Househusband",
-      "publisher": "viz",
-      "genre": [
-        "Manga"
-      ],
-      "format": "both",
-      "status": "ongoing",
-      "amazonQuery": "The Way of the Househusband manga volume",
-      "coverImage": "https://dw9to29mmj727.cloudfront.net/products/1974766489.jpg"
-    },
-    {
-      "slug": "vagabond-definitive-edition",
-      "title": "Vagabond Definitive Edition",
-      "publisher": "viz",
-      "genre": [
-        "Manga"
-      ],
-      "format": "both",
-      "status": "ongoing",
-      "amazonQuery": "Vagabond Definitive Edition manga volume",
-      "coverImage": "https://dw9to29mmj727.cloudfront.net/products/1974763013.png"
-    },
-    {
-      "slug": "the-ichinose-family-s-deadly-sins",
-      "title": "The Ichinose Family’s Deadly Sins",
-      "publisher": "viz",
-      "genre": [
-        "Manga"
-      ],
-      "format": "both",
-      "status": "ongoing",
-      "amazonQuery": "The Ichinose Family’s Deadly Sins manga volume",
-      "coverImage": "https://dwgkfo5b3odmw.cloudfront.net/manga/thumbs/thumb-193548-IchinoseFamilysDeadlySins_DigitalGN01_C1_Web-3-IsMV-E2Cr0VSSVgOfePRTg.jpg"
-    },
-    {
-      "slug": "witch-watch",
-      "title": "WITCH WATCH",
-      "publisher": "viz",
-      "genre": [
-        "Manga"
-      ],
-      "format": "both",
-      "status": "ongoing",
-      "amazonQuery": "WITCH WATCH manga volume"
-    },
-    {
-      "slug": "bocchi-the-rock-comic-anthology",
-      "title": "Bocchi the Rock! Comic Anthology",
+      "slug": "bocchi-the-rock",
+      "title": "Bocchi the Rock!",
       "publisher": "yen-press",
       "genre": [
         "Manga"
       ],
       "format": "both",
       "status": "ongoing",
-      "amazonQuery": "Bocchi the Rock! Comic Anthology manga volume",
-      "coverImage": "https://images.yenpress.com/imgs/9798855428155.jpg?w=171&h=257&type=books&s=6833e9dd6f9094cd3585ac0a03736ba0"
+      "amazonQuery": "Bocchi the Rock! manga volume",
+      "coverImage": "https://images.yenpress.com/imgs/9798855440362.jpg?w=171&h=257&type=books&s=f8195968fe108ef6ec64750a6bd23643"
     },
     {
-      "slug": "full-metal-panic-family",
-      "title": "Full Metal Panic! Family",
+      "slug": "meiji-era-master-and-servant-tungsten",
+      "title": "Meiji-Era Master-and-Servant Tungsten",
       "publisher": "yen-press",
       "genre": [
         "Manga"
       ],
       "format": "both",
       "status": "ongoing",
-      "amazonQuery": "Full Metal Panic! Family manga volume",
-      "coverImage": "https://images.yenpress.com/imgs/9798855440348.jpg?w=171&h=257&type=books&s=d5cd8cbddf6a94c63f44fa96b11cbe9b"
+      "amazonQuery": "Meiji-Era Master-and-Servant Tungsten manga volume",
+      "coverImage": "https://images.yenpress.com/imgs/9798855436488.jpg?w=171&h=257&type=books&s=99b5e7c8d1a8f4f35f811328e3b994b4"
     },
     {
-      "slug": "kindergarten-wars",
-      "title": "Kindergarten Wars",
+      "slug": "trinity-seven",
+      "title": "Trinity Seven",
       "publisher": "yen-press",
       "genre": [
         "Manga"
       ],
       "format": "both",
       "status": "ongoing",
-      "amazonQuery": "Kindergarten Wars manga volume",
-      "coverImage": "https://images.yenpress.com/imgs/9798855409161.jpg?w=171&h=257&type=books&s=158df828864eb4aef0b2a20d2627b18c"
+      "amazonQuery": "Trinity Seven manga volume",
+      "coverImage": "https://images.yenpress.com/imgs/9798855438536.jpg?w=171&h=257&type=books&s=cd95a1ebe433d9eb3291c31fae6eb87a"
     },
     {
-      "slug": "lycoris-recoil-official-comic-anthology-reload",
-      "title": "Lycoris Recoil Official Comic Anthology: Reload",
+      "slug": "from-villainess-to-healer",
+      "title": "From Villainess to Healer",
       "publisher": "yen-press",
       "genre": [
         "Manga"
       ],
       "format": "both",
       "status": "ongoing",
-      "amazonQuery": "Lycoris Recoil Official Comic Anthology: Reload manga volume",
-      "coverImage": "https://images.yenpress.com/imgs/9798855415025.jpg?w=171&h=257&type=books&s=99ff6c3a42db441a87cb77559005d9c7"
+      "amazonQuery": "From Villainess to Healer manga volume",
+      "coverImage": "https://images.yenpress.com/imgs/9781718329164.jpg?w=171&h=257&type=books&s=2acf3c1992084ea08676867a33070f5b"
     },
     {
-      "slug": "two-a-m-at-the-dining-table",
-      "title": "Two A.M. at the Dining Table",
+      "slug": "isekai-tensei-recruited-to-another-world",
+      "title": "Isekai Tensei: Recruited to Another World",
       "publisher": "yen-press",
       "genre": [
         "Manga"
       ],
       "format": "both",
       "status": "ongoing",
-      "amazonQuery": "Two A.M. at the Dining Table manga volume",
-      "coverImage": "https://images.yenpress.com/imgs/9798855430615.jpg?w=171&h=257&type=books&v=20261123050001&s=c5a68a15b3c0d857c4064db71d642b81"
+      "amazonQuery": "Isekai Tensei: Recruited to Another World manga volume",
+      "coverImage": "https://images.yenpress.com/imgs/9781718360464.jpg?w=171&h=257&type=books&s=4bf3057be0adf7813a910811ac985641"
     },
     {
-      "slug": "ascendance-of-a-bookworm-manga-part-2",
-      "title": "Ascendance of a Bookworm (Manga) Part 2",
+      "slug": "my-quiet-blacksmith-life-in-another-world",
+      "title": "My Quiet Blacksmith Life in Another World",
       "publisher": "yen-press",
       "genre": [
         "Manga"
       ],
       "format": "both",
       "status": "ongoing",
-      "amazonQuery": "Ascendance of a Bookworm (Manga) Part 2 manga volume",
-      "coverImage": "https://images.yenpress.com/imgs/9781718372665.jpg?w=171&h=257&type=books&s=91b4362ea7e68321f0a9772d15decb0f"
+      "amazonQuery": "My Quiet Blacksmith Life in Another World manga volume",
+      "coverImage": "https://images.yenpress.com/imgs/9781718320741.jpg?w=171&h=257&type=books&s=3e9236d9db57151302547de75202b7b5"
     },
     {
-      "slug": "from-villainess-to-healer-i-know-the-cheat-to-change-my-fate",
-      "title": "From Villainess to Healer: I Know the Cheat to Change My Fate",
+      "slug": "a-pen-handcuffs-and-a-common-law-marriage",
+      "title": "A Pen, Handcuffs, and a Common-Law Marriage",
       "publisher": "yen-press",
       "genre": [
         "Manga"
       ],
       "format": "both",
       "status": "ongoing",
-      "amazonQuery": "From Villainess to Healer: I Know the Cheat to Change My Fate manga volume",
-      "coverImage": "https://images.yenpress.com/imgs/9781718333628.jpg?w=171&h=257&type=books&s=24b19b48489a9530e252ce41db4f52b0"
+      "amazonQuery": "A Pen, Handcuffs, and a Common-Law Marriage manga volume",
+      "coverImage": "https://images.yenpress.com/imgs/9798855417951.jpg?w=171&h=257&type=books&s=01254d5dab01e2ecacf3d0c476d850ee"
     },
     {
-      "slug": "mad-miniscape",
-      "title": "Mad Miniscape",
+      "slug": "after-school-duty",
+      "title": "After-School Duty",
       "publisher": "yen-press",
       "genre": [
         "Manga"
       ],
       "format": "both",
       "status": "ongoing",
-      "amazonQuery": "Mad Miniscape manga volume",
-      "coverImage": "https://images.yenpress.com/imgs/9798855424973.jpg?w=171&h=257&type=books&s=8685aac3d3b77dcf4e73dca5e42a6f12"
+      "amazonQuery": "After-School Duty manga volume",
+      "coverImage": "https://images.yenpress.com/imgs/9798855432763.jpg?w=171&h=257&type=books&v=20260921050002&s=f96a44a2c69f7b3421a9ae35ed92afeb"
     },
     {
-      "slug": "my-oh-my-atami-kun",
-      "title": "My Oh My, Atami-kun",
+      "slug": "after-school-hanako-kun",
+      "title": "After-school Hanako-kun",
       "publisher": "yen-press",
       "genre": [
         "Manga"
       ],
       "format": "both",
       "status": "ongoing",
-      "amazonQuery": "My Oh My, Atami-kun manga volume",
-      "coverImage": "https://images.yenpress.com/imgs/9798855435276.jpg?w=171&h=257&type=books&s=4e3dd2387b123f560b300b85131a9bd9"
+      "amazonQuery": "After-school Hanako-kun manga volume",
+      "coverImage": "https://images.yenpress.com/imgs/9798855439847.jpg?w=171&h=257&type=books&s=c1ed331ac4e43a4721abd301faad3b59"
     },
     {
-      "slug": "spring-storm-and-monster",
-      "title": "Spring Storm and Monster",
+      "slug": "ako-and-bambi",
+      "title": "Ako and Bambi",
       "publisher": "yen-press",
       "genre": [
         "Manga"
       ],
       "format": "both",
       "status": "ongoing",
-      "amazonQuery": "Spring Storm and Monster manga volume",
-      "coverImage": "https://images.yenpress.com/imgs/9798855423396.jpg?w=171&h=257&type=books&s=c6ccdc9cb7c55ccec0521705c44d6ad5"
+      "amazonQuery": "Ako and Bambi manga volume",
+      "coverImage": "https://images.yenpress.com/imgs/9798855403350.jpg?w=171&h=257&type=books&s=44ba37a230808ac4278eba4f0bf67918"
     },
     {
-      "slug": "battlefront-of-the-great-powers",
-      "title": "Battlefront of the Great Powers",
+      "slug": "alma-chan-wants-to-be-a-family",
+      "title": "Alma-chan Wants to Be a Family!",
       "publisher": "yen-press",
       "genre": [
         "Manga"
       ],
       "format": "both",
       "status": "ongoing",
-      "amazonQuery": "Battlefront of the Great Powers manga volume",
-      "coverImage": "https://images.yenpress.com/imgs/9798855416510.jpg?w=171&h=257&type=books&s=1cb7de7496a51f9b29cc71646deed273"
+      "amazonQuery": "Alma-chan Wants to Be a Family! manga volume",
+      "coverImage": "https://images.yenpress.com/imgs/9798855432343.jpg?w=171&h=257&type=books&s=fbf97ead896afad893c8aaed2259143e"
     },
     {
-      "slug": "clevatess-the-king-of-dark-beasts-the-baby-and-the-undead-hero",
-      "title": "Clevatess: The King of Dark Beasts, the Baby, and the Undead Hero",
+      "slug": "battle-royale-deluxe-edition",
+      "title": "Battle Royale Deluxe Edition",
       "publisher": "yen-press",
       "genre": [
         "Manga"
       ],
       "format": "both",
       "status": "ongoing",
-      "amazonQuery": "Clevatess: The King of Dark Beasts, the Baby, and the Undead Hero manga volume",
-      "coverImage": "https://images.yenpress.com/imgs/9798855442861.jpg?w=171&h=257&type=books&v=20260810050002&s=00bc3e1ce0b0dd30556ea0bf7143d884"
+      "amazonQuery": "Battle Royale Deluxe Edition manga volume",
+      "coverImage": "https://images.yenpress.com/imgs/9798855431483.jpg?w=171&h=257&type=books&s=d67cb4a91336080a31a185d1a79bcbe5"
     },
     {
-      "slug": "contract-sisters",
-      "title": "Contract Sisters",
+      "slug": "deep-sea-aquarium-magmell",
+      "title": "Deep-Sea Aquarium Magmell",
       "publisher": "yen-press",
       "genre": [
         "Manga"
       ],
       "format": "both",
       "status": "ongoing",
-      "amazonQuery": "Contract Sisters manga volume",
-      "coverImage": "https://images.yenpress.com/imgs/9798855433784.jpg?w=171&h=257&type=books&v=20260906000011&s=2fe395af6135b6845d68f4439a07c021"
+      "amazonQuery": "Deep-Sea Aquarium Magmell manga volume",
+      "coverImage": "https://images.yenpress.com/imgs/9798855421583.jpg?w=171&h=257&type=books&s=6395357817984df31b0eb5afb657d31d"
     },
     {
-      "slug": "egg-i-m-your-child",
-      "title": "egg: I’m Your Child",
+      "slug": "gabriel-dropout",
+      "title": "Gabriel Dropout",
       "publisher": "yen-press",
       "genre": [
         "Manga"
       ],
       "format": "both",
       "status": "ongoing",
-      "amazonQuery": "egg: I’m Your Child manga volume",
-      "coverImage": "https://images.yenpress.com/imgs/9798855431223.jpg?w=171&h=257&type=books&s=4ed01d091358486c1f2cf743076a9648"
+      "amazonQuery": "Gabriel Dropout manga volume",
+      "coverImage": "https://images.yenpress.com/imgs/9798855438376.jpg?w=171&h=257&type=books&s=341bbf1db84d512271fb3ad53f9597b7"
     },
     {
-      "slug": "he-was-my-brother",
-      "title": "He Was My Brother",
+      "slug": "gusts-and-beats",
+      "title": "Gusts and Beats",
       "publisher": "yen-press",
       "genre": [
         "Manga"
       ],
       "format": "both",
       "status": "ongoing",
-      "amazonQuery": "He Was My Brother manga volume",
-      "coverImage": "https://images.yenpress.com/imgs/9798855442915.jpg?w=171&h=257&type=books&s=83d433b998ff702c9581c41cbb394736"
+      "amazonQuery": "Gusts and Beats manga volume",
+      "coverImage": "https://images.yenpress.com/imgs/9798855432008.jpg?w=171&h=257&type=books&s=09fc7aa06727a78dcab6bb93e21669c5"
     },
     {
-      "slug": "honey-trap-shared-house",
-      "title": "Honey Trap Shared House",
+      "slug": "hand-in-hand-with-mu-chan-lessons-from-my-autistic-daughter",
+      "title": "Hand in Hand with Mu-chan: Lessons from My Autistic Daughter",
       "publisher": "yen-press",
       "genre": [
         "Manga"
       ],
       "format": "both",
       "status": "ongoing",
-      "amazonQuery": "Honey Trap Shared House manga volume",
-      "coverImage": "https://images.yenpress.com/imgs/9798855438550.jpg?w=171&h=257&type=books&s=aa501d93164ea01a5bd7fa706e9320be"
+      "amazonQuery": "Hand in Hand with Mu-chan: Lessons from My Autistic Daughter manga volume",
+      "coverImage": "https://images.yenpress.com/imgs/9798855426687.jpg?w=171&h=257&type=books&s=197f0dc00ac2ebef0e2e6ccd942b1148"
     },
     {
-      "slug": "is-the-order-a-rabbit",
-      "title": "Is the Order a Rabbit?",
+      "slug": "handyman-saitou-in-another-world",
+      "title": "Handyman Saitou in Another World",
       "publisher": "yen-press",
       "genre": [
         "Manga"
       ],
       "format": "both",
       "status": "ongoing",
-      "amazonQuery": "Is the Order a Rabbit? manga volume",
-      "coverImage": "https://images.yenpress.com/imgs/9798855405941.jpg?w=171&h=257&type=books&v=20260906000008&s=583482c2f83ac8af938858c13a19363f"
+      "amazonQuery": "Handyman Saitou in Another World manga volume",
+      "coverImage": "https://images.yenpress.com/imgs/9798855401288.jpg?w=171&h=257&type=books&s=8996eb05182c91607aafbe20879a92d5"
     },
     {
-      "slug": "isekai-samurai",
-      "title": "Isekai Samurai",
+      "slug": "hirano-and-kagiura",
+      "title": "Hirano and Kagiura",
       "publisher": "yen-press",
       "genre": [
         "Manga"
       ],
       "format": "both",
       "status": "ongoing",
-      "amazonQuery": "Isekai Samurai manga volume",
-      "coverImage": "https://images.yenpress.com/imgs/9798855425260.jpg?w=171&h=257&type=books&v=20260906000010&s=dd24c51320f4a0bee592c6f4a4bb3a2d"
+      "amazonQuery": "Hirano and Kagiura manga volume",
+      "coverImage": "https://images.yenpress.com/imgs/9798855439373.jpg?w=171&h=257&type=books&s=d1464a88fa3472ab3859ff576d3bfbfb"
     },
     {
-      "slug": "izumi-and-the-dragon-encyclopedia",
-      "title": "Izumi and the Dragon Encyclopedia",
+      "slug": "i-don-t-know-which-is-love",
+      "title": "I Don't Know Which Is Love",
       "publisher": "yen-press",
       "genre": [
         "Manga"
       ],
       "format": "both",
       "status": "ongoing",
-      "amazonQuery": "Izumi and the Dragon Encyclopedia manga volume",
-      "coverImage": "https://images.yenpress.com/imgs/9798855436426.jpg?w=171&h=257&type=books&s=4c25fa4f58cf61a9bc2bdababe4c39bc"
+      "amazonQuery": "I Don't Know Which Is Love manga volume",
+      "coverImage": "https://images.yenpress.com/imgs/9798855439298.jpg?w=171&h=257&type=books&s=4739003df8be5f216729f2a0abbc02c6"
     },
     {
-      "slug": "kakegurui-compulsive-gambler",
-      "title": "Kakegurui - Compulsive Gambler -",
+      "slug": "i-m-that-monster-girl-you-once-helped-out-a-middle-aged-teacher-finds-unexpected-popularity-in-another-world",
+      "title": "I'm That Monster Girl You Once Helped Out: A Middle-Aged Teacher Finds Unexpected Popularity in Another World",
       "publisher": "yen-press",
       "genre": [
         "Manga"
       ],
       "format": "both",
       "status": "ongoing",
-      "amazonQuery": "Kakegurui - Compulsive Gambler - manga volume",
-      "coverImage": "https://images.yenpress.com/imgs/9798855440201.jpg?w=171&h=257&type=books&v=20260906000009&s=4c2b44f2be8b5bd584edbe716613931b"
+      "amazonQuery": "I'm That Monster Girl You Once Helped Out: A Middle-Aged Teacher Finds Unexpected Popularity in Another World manga volume",
+      "coverImage": "https://images.yenpress.com/imgs/9798855442939.jpg?w=171&h=257&type=books&s=0c5d7892bc89d3b31d3b532d84125565"
     },
     {
-      "slug": "laid-back-camp",
-      "title": "Laid-Back Camp",
+      "slug": "love-me-to-my-core",
+      "title": "Love Me to My Core",
       "publisher": "yen-press",
       "genre": [
         "Manga"
       ],
       "format": "both",
       "status": "ongoing",
-      "amazonQuery": "Laid-Back Camp manga volume",
-      "coverImage": "https://images.yenpress.com/imgs/9798855440386.jpg?w=171&h=257&type=books&s=0f977879857750b15449318b7b05becb"
+      "amazonQuery": "Love Me to My Core manga volume",
+      "coverImage": "https://images.yenpress.com/imgs/9798855433272.jpg?w=171&h=257&type=books&v=20260921050002&s=7efd8091e35bc704f21fff9c832635dc"
     },
     {
-      "slug": "let-this-grieving-soul-retire",
-      "title": "Let This Grieving Soul Retire",
+      "slug": "playing-death-games-to-put-food-on-the-table",
+      "title": "Playing Death Games to Put Food on the Table",
       "publisher": "yen-press",
       "genre": [
         "Manga"
       ],
       "format": "both",
       "status": "ongoing",
-      "amazonQuery": "Let This Grieving Soul Retire manga volume",
-      "coverImage": "https://images.yenpress.com/imgs/9798855433951.jpg?w=171&h=257&type=books&v=20260706050002&s=24680fd0a61af4563110c616055f5f1b"
+      "amazonQuery": "Playing Death Games to Put Food on the Table manga volume",
+      "coverImage": "https://images.yenpress.com/imgs/9798855420890.jpg?w=171&h=257&type=books&v=20260906000008&s=c0220831e5d810017e38cc54d69d7ac3"
     },
     {
-      "slug": "love-at-the-city-s-edge-on-a-moonlit-night",
-      "title": "Love at the City's Edge on a Moonlit Night",
+      "slug": "shigahime",
+      "title": "Shigahime",
       "publisher": "yen-press",
       "genre": [
         "Manga"
       ],
       "format": "both",
       "status": "ongoing",
-      "amazonQuery": "Love at the City's Edge on a Moonlit Night manga volume",
-      "coverImage": "https://images.yenpress.com/imgs/9798855425338.jpg?w=171&h=257&type=books&s=da82cc527ee43a17639b625ac4837649"
+      "amazonQuery": "Shigahime manga volume",
+      "coverImage": "https://images.yenpress.com/imgs/9798855416480.jpg?w=171&h=257&type=books&s=9a37314a52fe1ddb2b282398941e9716"
     },
     {
-      "slug": "magical-midlifer",
-      "title": "Magical Midlifer",
+      "slug": "sinful-is-the-angel-who-loves",
+      "title": "Sinful Is the Angel Who Loves",
       "publisher": "yen-press",
       "genre": [
         "Manga"
       ],
       "format": "both",
       "status": "ongoing",
-      "amazonQuery": "Magical Midlifer manga volume",
-      "coverImage": "https://images.yenpress.com/imgs/9798855408096.jpg?w=171&h=257&type=books&s=15074f458f2651a04540f209bec21797"
+      "amazonQuery": "Sinful Is the Angel Who Loves manga volume",
+      "coverImage": "https://images.yenpress.com/imgs/9798855438994.jpg?w=171&h=257&type=books&s=f38ba0b343c38324ba07bc9314eb9a0a"
     },
     {
-      "slug": "moscow-2160",
-      "title": "Moscow 2160",
+      "slug": "stomp-kick-love",
+      "title": "Stomp, Kick, Love",
       "publisher": "yen-press",
       "genre": [
         "Manga"
       ],
       "format": "both",
       "status": "ongoing",
-      "amazonQuery": "Moscow 2160 manga volume",
-      "coverImage": "https://images.yenpress.com/imgs/9798855432145.jpg?w=171&h=257&type=books&s=c365137649c58aeb40426f865fa84756"
+      "amazonQuery": "Stomp, Kick, Love manga volume",
+      "coverImage": "https://images.yenpress.com/imgs/9798855423532.jpg?w=171&h=257&type=books&s=6161dc2ba9f523c6777a80f565db3ab9"
     },
     {
-      "slug": "my-girlfriend-is-a-colossal-cutie",
-      "title": "My Girlfriend Is a Colossal Cutie",
+      "slug": "strategic-lovers",
+      "title": "Strategic Lovers",
       "publisher": "yen-press",
       "genre": [
         "Manga"
       ],
       "format": "both",
       "status": "ongoing",
-      "amazonQuery": "My Girlfriend Is a Colossal Cutie manga volume",
-      "coverImage": "https://images.yenpress.com/imgs/9798855432725.jpg?w=171&h=257&type=books&s=c63e1c36f5a9a5fb3f714f0dae16d3b3"
+      "amazonQuery": "Strategic Lovers manga volume",
+      "coverImage": "https://images.yenpress.com/imgs/9798855403916.jpg?w=171&h=257&type=books&s=9646af98abceb6e34340ed69f7f7d0f0"
     },
     {
-      "slug": "pink-habanero",
-      "title": "Pink & Habanero",
+      "slug": "studio-cabana",
+      "title": "Studio Cabana",
       "publisher": "yen-press",
       "genre": [
         "Manga"
       ],
       "format": "both",
       "status": "ongoing",
-      "amazonQuery": "Pink & Habanero manga volume",
-      "coverImage": "https://images.yenpress.com/imgs/9781975397524.jpg?w=171&h=257&type=books&s=f85f1d408078150d814a961c38db8c02"
+      "amazonQuery": "Studio Cabana manga volume",
+      "coverImage": "https://images.yenpress.com/imgs/9798855436709.jpg?w=171&h=257&type=books&s=f002410c053c26d14b0b1396735133d7"
     },
     {
-      "slug": "shadows-house",
-      "title": "Shadows House",
+      "slug": "super-string-marco-polo-s-travel-to-the-multiverse",
+      "title": "Super String: Marco Polo’s Travel to the Multiverse",
       "publisher": "yen-press",
       "genre": [
         "Manga"
       ],
       "format": "both",
       "status": "ongoing",
-      "amazonQuery": "Shadows House manga volume",
-      "coverImage": "https://images.yenpress.com/imgs/9798855403510.jpg?w=171&h=257&type=books&s=6c46c832ef4b49d5df16878388094efa"
+      "amazonQuery": "Super String: Marco Polo’s Travel to the Multiverse manga volume",
+      "coverImage": "https://images.yenpress.com/imgs/9798855411478.jpg?w=171&h=257&type=books&v=20261004000001&s=67f554ff6f25042cfd33f0b2aa15c26c"
     },
     {
-      "slug": "sword-art-online-ordinal-scale",
-      "title": "Sword Art Online Ordinal Scale",
+      "slug": "takahashi-from-the-bike-shop",
+      "title": "Takahashi from the Bike Shop",
       "publisher": "yen-press",
       "genre": [
         "Manga"
       ],
       "format": "both",
       "status": "ongoing",
-      "amazonQuery": "Sword Art Online Ordinal Scale manga volume",
-      "coverImage": "https://images.yenpress.com/imgs/9798855411843.jpg?w=171&h=257&type=books&s=e8a1e9d1026a846ccc048ceb5b89ecbc"
+      "amazonQuery": "Takahashi from the Bike Shop manga volume",
+      "coverImage": "https://images.yenpress.com/imgs/9798855404531.jpg?w=171&h=257&type=books&s=4e877989114db50b7b6e4bce1ba75d74"
     },
     {
-      "slug": "the-guy-she-was-interested-in-wasn-t-a-guy-at-all",
-      "title": "The Guy She Was Interested In Wasn't a Guy at All",
+      "slug": "the-demons-are-planning-something-good",
+      "title": "The Demons Are Planning Something Good!",
       "publisher": "yen-press",
       "genre": [
         "Manga"
       ],
       "format": "both",
       "status": "ongoing",
-      "amazonQuery": "The Guy She Was Interested In Wasn't a Guy at All manga volume",
-      "coverImage": "https://images.yenpress.com/imgs/9798855444629.jpg?w=171&h=257&type=books&v=20260616090001&s=4f1875e8e5297a47147e9a288625fb37"
+      "amazonQuery": "The Demons Are Planning Something Good! manga volume",
+      "coverImage": "https://images.yenpress.com/imgs/9798855438673.jpg?w=171&h=257&type=books&v=20260906000010&s=2fd75cf1263eaf4a829cce87d121f70b"
     },
     {
-      "slug": "tougen-anki-legend-of-the-cursed-blood",
-      "title": "Tougen Anki: Legend of the Cursed Blood",
+      "slug": "the-purple-clavel-they-took-everything-so-i-ve-bloomed-once-more-as-a-villainous-femme-fatale",
+      "title": "The Purple Clavel: They Took Everything, So I’ve Bloomed Once More as a Villainous Femme Fatale",
       "publisher": "yen-press",
       "genre": [
         "Manga"
       ],
       "format": "both",
       "status": "ongoing",
-      "amazonQuery": "Tougen Anki: Legend of the Cursed Blood manga volume",
-      "coverImage": "https://images.yenpress.com/imgs/9798855400014.jpg?w=171&h=257&type=books&s=1b3eee69c9c53c682718c82957066977"
+      "amazonQuery": "The Purple Clavel: They Took Everything, So I’ve Bloomed Once More as a Villainous Femme Fatale manga volume",
+      "coverImage": "https://images.yenpress.com/imgs/9798855430905.jpg?w=171&h=257&type=books&s=755cd0fc764cb968c47fda93dc7a73f8"
     },
     {
-      "slug": "tsubaki-chou-lonely-planet",
-      "title": "Tsubaki-chou Lonely Planet",
+      "slug": "the-reincarnated-devil-s-plot-for-raising-the-ultimate-hero",
+      "title": "The Reincarnated Devil's Plot for Raising the Ultimate Hero",
       "publisher": "yen-press",
       "genre": [
         "Manga"
       ],
       "format": "both",
       "status": "ongoing",
-      "amazonQuery": "Tsubaki-chou Lonely Planet manga volume",
-      "coverImage": "https://images.yenpress.com/imgs/9781975346447.jpg?w=171&h=257&type=books&s=1884c76494d39132af2c351e7a4f0477"
+      "amazonQuery": "The Reincarnated Devil's Plot for Raising the Ultimate Hero manga volume",
+      "coverImage": "https://images.yenpress.com/imgs/9798855430325.jpg?w=171&h=257&type=books&s=b6238ba05fc104d72dacec3fd46f9577"
     },
     {
-      "slug": "witch-and-hound",
-      "title": "Witch and Hound",
+      "slug": "the-saga-of-tanya-the-evil",
+      "title": "The Saga of Tanya the Evil",
       "publisher": "yen-press",
       "genre": [
         "Manga"
       ],
       "format": "both",
       "status": "ongoing",
-      "amazonQuery": "Witch and Hound manga volume",
-      "coverImage": "https://images.yenpress.com/imgs/9798855434927.jpg?w=171&h=257&type=books&s=c5c547f371111c3c6f294a0d8b464e17"
+      "amazonQuery": "The Saga of Tanya the Evil manga volume",
+      "coverImage": "https://images.yenpress.com/imgs/9798855406849.jpg?w=171&h=257&type=books&v=20260705000001&s=1a4f00a6becf3b9a9c18913a20264c2a"
+    },
+    {
+      "slug": "the-war-of-greedy-witches",
+      "title": "The War of Greedy Witches",
+      "publisher": "yen-press",
+      "genre": [
+        "Manga"
+      ],
+      "format": "both",
+      "status": "ongoing",
+      "amazonQuery": "The War of Greedy Witches manga volume",
+      "coverImage": "https://images.yenpress.com/imgs/9798855401509.jpg?w=171&h=257&type=books&s=a578c4eb1be532608500a040d2e8d362"
+    },
+    {
+      "slug": "then-shall-i-kill-in-your-stead",
+      "title": "Then Shall I Kill in Your Stead?",
+      "publisher": "yen-press",
+      "genre": [
+        "Manga"
+      ],
+      "format": "both",
+      "status": "ongoing",
+      "amazonQuery": "Then Shall I Kill in Your Stead? manga volume",
+      "coverImage": "https://images.yenpress.com/imgs/9798855427042.jpg?w=171&h=257&type=books&v=20260906000007&s=40a0ea4ab8877e4ca6166bb0d521817c"
+    },
+    {
+      "slug": "touge-oni-primal-gods-in-ancient-times",
+      "title": "Touge Oni: Primal Gods in Ancient Times",
+      "publisher": "yen-press",
+      "genre": [
+        "Manga"
+      ],
+      "format": "both",
+      "status": "ongoing",
+      "amazonQuery": "Touge Oni: Primal Gods in Ancient Times manga volume",
+      "coverImage": "https://images.yenpress.com/imgs/9798855439908.jpg?w=171&h=257&type=books&s=7e54402a3284f2443dcbbc664dc0c164"
+    },
+    {
+      "slug": "triage-x",
+      "title": "Triage X",
+      "publisher": "yen-press",
+      "genre": [
+        "Manga"
+      ],
+      "format": "both",
+      "status": "ongoing",
+      "amazonQuery": "Triage X manga volume",
+      "coverImage": "https://images.yenpress.com/imgs/9798855438512.jpg?w=171&h=257&type=books&v=20260705000004&s=0855c10110209724e20b3e9862597d97"
+    },
+    {
+      "slug": "twilight-vessel-gods",
+      "title": "Twilight Vessel-Gods",
+      "publisher": "yen-press",
+      "genre": [
+        "Manga"
+      ],
+      "format": "both",
+      "status": "ongoing",
+      "amazonQuery": "Twilight Vessel-Gods manga volume",
+      "coverImage": "https://images.yenpress.com/imgs/9798855438130.jpg?w=171&h=257&type=books&s=9640b6dc0e10b2940fb0df38cfd2f4a9"
+    },
+    {
+      "slug": "bel-blatt-deluxe-edition",
+      "title": "Übel Blatt Deluxe Edition",
+      "publisher": "yen-press",
+      "genre": [
+        "Manga"
+      ],
+      "format": "both",
+      "status": "ongoing",
+      "amazonQuery": "Übel Blatt Deluxe Edition manga volume",
+      "coverImage": "https://images.yenpress.com/imgs/9798855413977.jpg?w=171&h=257&type=books&v=20261109050003&s=50ea502ff3169b338339b593bc3f15fb"
+    },
+    {
+      "slug": "what-does-the-fox-say",
+      "title": "What Does the Fox Say?",
+      "publisher": "yen-press",
+      "genre": [
+        "Manga"
+      ],
+      "format": "both",
+      "status": "ongoing",
+      "amazonQuery": "What Does the Fox Say? manga volume",
+      "coverImage": "https://images.yenpress.com/imgs/9798855423945.jpg?w=171&h=257&type=books&v=20261004000002&s=94c058c6ccb08056390d36feeb617e02"
+    },
+    {
+      "slug": "witches-can-t-be-collared",
+      "title": "Witches Can't Be Collared",
+      "publisher": "yen-press",
+      "genre": [
+        "Manga"
+      ],
+      "format": "both",
+      "status": "ongoing",
+      "amazonQuery": "Witches Can't Be Collared manga volume",
+      "coverImage": "https://images.yenpress.com/imgs/9798855438154.jpg?w=171&h=257&type=books&s=c4a6a53fee02034fe870e6057fcacb67"
+    },
+    {
+      "slug": "yamada-s-class-diary",
+      "title": "Yamada's Class Diary",
+      "publisher": "yen-press",
+      "genre": [
+        "Manga"
+      ],
+      "format": "both",
+      "status": "ongoing",
+      "amazonQuery": "Yamada's Class Diary manga volume",
+      "coverImage": "https://images.yenpress.com/imgs/9798855439014.jpg?w=171&h=257&type=books&s=0e8ff816f8805ad0bd40d3f3a848c92e"
+    },
+    {
+      "slug": "your-castle-s-little-helper-please-feed-me-i-ll-work",
+      "title": "Your Castle's Little Helper: Please Feed Me, I'll Work",
+      "publisher": "yen-press",
+      "genre": [
+        "Manga"
+      ],
+      "format": "both",
+      "status": "ongoing",
+      "amazonQuery": "Your Castle's Little Helper: Please Feed Me, I'll Work manga volume",
+      "coverImage": "https://images.yenpress.com/imgs/9798855432220.jpg?w=171&h=257&type=books&s=7141a50c639f2a47063c8a17640a4d1a"
+    },
+    {
+      "slug": "divine-incursions",
+      "title": "Divine Incursions",
+      "publisher": "yen-press",
+      "genre": [
+        "Manga"
+      ],
+      "format": "both",
+      "status": "ongoing",
+      "amazonQuery": "Divine Incursions manga volume",
+      "coverImage": "https://images.yenpress.com/imgs/9798855427837.jpg?w=171&h=257&type=books&s=e42018658a5b4cc8d9ecf5641549163a"
     },
     {
       "slug": "a-man-and-his-cat",
@@ -11793,18 +11925,18 @@
       "source": "publisher"
     },
     {
-      "id": "r626",
-      "seriesSlug": "colette-decides-to-die",
-      "volume": 8,
+      "id": "r629",
+      "seriesSlug": "dragon-quest-the-adventure-of-dai",
+      "volume": 7,
       "date": "2026-08-04",
       "format": "physical",
       "confirmed": true,
       "source": "publisher"
     },
     {
-      "id": "r628",
-      "seriesSlug": "daydream-darling",
-      "volume": 1,
+      "id": "r630",
+      "seriesSlug": "ichi-the-witch",
+      "volume": 4,
       "date": "2026-08-04",
       "format": "physical",
       "confirmed": true,
@@ -11829,18 +11961,18 @@
       "source": "publisher"
     },
     {
-      "id": "r636",
-      "seriesSlug": "the-elusive-samurai",
-      "volume": 21,
+      "id": "r634",
+      "seriesSlug": "shinobi-undercover",
+      "volume": 2,
       "date": "2026-08-04",
       "format": "physical",
       "confirmed": true,
       "source": "publisher"
     },
     {
-      "id": "r637",
-      "seriesSlug": "the-marshal-king",
-      "volume": 1,
+      "id": "r635",
+      "seriesSlug": "the-bugle-call-song-of-war",
+      "volume": 8,
       "date": "2026-08-04",
       "format": "physical",
       "confirmed": true,
@@ -11865,28 +11997,37 @@
       "source": "publisher"
     },
     {
-      "id": "r642",
-      "seriesSlug": "mao",
-      "volume": 25,
+      "id": "r641",
+      "seriesSlug": "kill-blue",
+      "volume": 8,
       "date": "2026-08-11",
       "format": "physical",
       "confirmed": true,
       "source": "publisher"
     },
     {
-      "id": "r647",
-      "seriesSlug": "centuria",
-      "volume": 3,
-      "date": "2026-08-18",
+      "id": "r644",
+      "seriesSlug": "rai-rai-rai",
+      "volume": 5,
+      "date": "2026-08-11",
       "format": "physical",
       "confirmed": true,
       "source": "publisher"
     },
     {
-      "id": "r649",
-      "seriesSlug": "hunter-x-hunter-3-in-1-edition",
+      "id": "r645",
+      "seriesSlug": "rainbows-after-storms",
+      "volume": 11,
+      "date": "2026-08-11",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r646",
+      "seriesSlug": "tsumiki-ogami-s-not-so-ordinary-life",
       "volume": 7,
-      "date": "2026-08-18",
+      "date": "2026-08-11",
       "format": "physical",
       "confirmed": true,
       "source": "publisher"
@@ -11895,6 +12036,15 @@
       "id": "r650",
       "seriesSlug": "kingdom",
       "volume": 10,
+      "date": "2026-08-18",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r651",
+      "seriesSlug": "magilumiere-magical-girls-inc",
+      "volume": 14,
       "date": "2026-08-18",
       "format": "physical",
       "confirmed": true,
@@ -11910,10 +12060,19 @@
       "source": "publisher"
     },
     {
-      "id": "r658",
-      "seriesSlug": "vagabond-definitive-edition",
-      "volume": 6,
+      "id": "r656",
+      "seriesSlug": "snowball-earth",
+      "volume": 9,
       "date": "2026-08-18",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r659",
+      "seriesSlug": "cosmos",
+      "volume": 6,
+      "date": "2026-08-25",
       "format": "physical",
       "confirmed": true,
       "source": "publisher"
@@ -11928,9 +12087,27 @@
       "source": "publisher"
     },
     {
-      "id": "r661",
-      "seriesSlug": "witch-watch",
-      "volume": 19,
+      "id": "r662",
+      "seriesSlug": "isekai-tensei-recruited-to-another-world",
+      "volume": 7,
+      "date": "2026-08-11",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r663",
+      "seriesSlug": "my-quiet-blacksmith-life-in-another-world",
+      "volume": 4,
+      "date": "2026-08-11",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r667",
+      "seriesSlug": "battle-royale-deluxe-edition",
+      "volume": 2,
       "date": "2026-08-25",
       "format": "physical",
       "confirmed": true,
@@ -11946,8 +12123,35 @@
       "source": "publisher"
     },
     {
-      "id": "r669",
-      "seriesSlug": "clevatess-the-king-of-dark-beasts-the-baby-and-the-undead-hero",
+      "id": "r671",
+      "seriesSlug": "deep-sea-aquarium-magmell",
+      "volume": 1,
+      "date": "2026-08-25",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r678",
+      "seriesSlug": "hand-in-hand-with-mu-chan-lessons-from-my-autistic-daughter",
+      "volume": 1,
+      "date": "2026-08-25",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r679",
+      "seriesSlug": "i-don-t-know-which-is-love",
+      "volume": 5,
+      "date": "2026-08-25",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r687",
+      "seriesSlug": "playing-death-games-to-put-food-on-the-table",
       "volume": 1,
       "date": "2026-08-25",
       "format": "physical",
@@ -11967,6 +12171,33 @@
       "id": "r690",
       "seriesSlug": "printernia-nippon-my-squishy-bio-printed-pet",
       "volume": 13,
+      "date": "2026-08-25",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r697",
+      "seriesSlug": "the-war-of-greedy-witches",
+      "volume": 5,
+      "date": "2026-08-25",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r698",
+      "seriesSlug": "then-shall-i-kill-in-your-stead",
+      "volume": 1,
+      "date": "2026-08-25",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r699",
+      "seriesSlug": "what-does-the-fox-say",
+      "volume": 1,
       "date": "2026-08-25",
       "format": "physical",
       "confirmed": true,
@@ -12144,8 +12375,26 @@
       "source": "publisher"
     },
     {
+      "id": "r731",
+      "seriesSlug": "a-star-brighter-than-the-sun",
+      "volume": 7,
+      "date": "2026-09-01",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
       "id": "r732",
       "seriesSlug": "hima-ten",
+      "volume": 2,
+      "date": "2026-09-01",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r733",
+      "seriesSlug": "i-m-no-angel",
       "volume": 2,
       "date": "2026-09-01",
       "format": "physical",
@@ -12165,15 +12414,6 @@
       "id": "r737",
       "seriesSlug": "nue-s-exorcist",
       "volume": 8,
-      "date": "2026-09-01",
-      "format": "physical",
-      "confirmed": true,
-      "source": "publisher"
-    },
-    {
-      "id": "r739",
-      "seriesSlug": "shiba-inu-rooms",
-      "volume": 1,
       "date": "2026-09-01",
       "format": "physical",
       "confirmed": true,
@@ -12211,6 +12451,42 @@
       "seriesSlug": "akira-failing-in-love",
       "volume": 4,
       "date": "2026-09-08",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r745",
+      "seriesSlug": "fly-me-to-the-moon",
+      "volume": 33,
+      "date": "2026-09-08",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r747",
+      "seriesSlug": "minecraft-the-manga",
+      "volume": 7,
+      "date": "2026-09-08",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r753",
+      "seriesSlug": "fool-night",
+      "volume": 10,
+      "date": "2026-09-15",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r754",
+      "seriesSlug": "haikyu-3-in-1-edition",
+      "volume": 10,
+      "date": "2026-09-15",
       "format": "physical",
       "confirmed": true,
       "source": "publisher"
@@ -12270,6 +12546,15 @@
       "source": "publisher"
     },
     {
+      "id": "r764",
+      "seriesSlug": "a-pen-handcuffs-and-a-common-law-marriage",
+      "volume": 2,
+      "date": "2026-09-22",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
       "id": "r774",
       "seriesSlug": "vinland-saga",
       "volume": 3,
@@ -12315,9 +12600,45 @@
       "source": "publisher"
     },
     {
+      "id": "r810",
+      "seriesSlug": "ichi-the-witch",
+      "volume": 5,
+      "date": "2026-10-06",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r811",
+      "seriesSlug": "kill-blue",
+      "volume": 9,
+      "date": "2026-10-06",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
       "id": "r813",
       "seriesSlug": "phantom-busters",
       "volume": 5,
+      "date": "2026-10-06",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r814",
+      "seriesSlug": "shinobi-undercover",
+      "volume": 3,
+      "date": "2026-10-06",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r815",
+      "seriesSlug": "the-bugle-call-song-of-war",
+      "volume": 9,
       "date": "2026-10-06",
       "format": "physical",
       "confirmed": true,
@@ -12360,6 +12681,15 @@
       "source": "publisher"
     },
     {
+      "id": "r823",
+      "seriesSlug": "rainbows-after-storms",
+      "volume": 12,
+      "date": "2026-10-13",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
       "id": "r825",
       "seriesSlug": "the-mortifying-ordeal-of-being-seen",
       "volume": 3,
@@ -12381,6 +12711,15 @@
       "id": "r827",
       "seriesSlug": "kingdom",
       "volume": 12,
+      "date": "2026-10-20",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r828",
+      "seriesSlug": "magilumiere-magical-girls-inc",
+      "volume": 15,
       "date": "2026-10-20",
       "format": "physical",
       "confirmed": true,
@@ -12414,6 +12753,15 @@
       "source": "publisher"
     },
     {
+      "id": "r836",
+      "seriesSlug": "isekai-tensei-recruited-to-another-world",
+      "volume": 8,
+      "date": "2026-10-13",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
       "id": "r839",
       "seriesSlug": "one-piece",
       "volume": 1,
@@ -12426,6 +12774,15 @@
       "id": "r842",
       "seriesSlug": "a-witch-s-life-in-mongol",
       "volume": 4,
+      "date": "2026-10-27",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r843",
+      "seriesSlug": "after-school-hanako-kun",
+      "volume": 2,
       "date": "2026-10-27",
       "format": "physical",
       "confirmed": true,
@@ -12450,45 +12807,9 @@
       "source": "publisher"
     },
     {
-      "id": "r858",
-      "seriesSlug": "lycoris-recoil-official-comic-anthology-reload",
-      "volume": 3,
-      "date": "2026-10-27",
-      "format": "physical",
-      "confirmed": true,
-      "source": "publisher"
-    },
-    {
-      "id": "r859",
-      "seriesSlug": "mad-miniscape",
-      "volume": 2,
-      "date": "2026-10-27",
-      "format": "physical",
-      "confirmed": true,
-      "source": "publisher"
-    },
-    {
       "id": "r860",
       "seriesSlug": "kemono-jihen",
       "volume": 5,
-      "date": "2026-10-27",
-      "format": "physical",
-      "confirmed": true,
-      "source": "publisher"
-    },
-    {
-      "id": "r865",
-      "seriesSlug": "spring-storm-and-monster",
-      "volume": 6,
-      "date": "2026-10-27",
-      "format": "physical",
-      "confirmed": true,
-      "source": "publisher"
-    },
-    {
-      "id": "r866",
-      "seriesSlug": "the-guy-she-was-interested-in-wasn-t-a-guy-at-all",
-      "volume": 4,
       "date": "2026-10-27",
       "format": "physical",
       "confirmed": true,
@@ -12522,24 +12843,6 @@
       "source": "publisher"
     },
     {
-      "id": "r874",
-      "seriesSlug": "colette-decides-to-die",
-      "volume": 9,
-      "date": "2026-11-03",
-      "format": "physical",
-      "confirmed": true,
-      "source": "publisher"
-    },
-    {
-      "id": "r875",
-      "seriesSlug": "daydream-darling",
-      "volume": 2,
-      "date": "2026-11-03",
-      "format": "physical",
-      "confirmed": true,
-      "source": "publisher"
-    },
-    {
       "id": "r876",
       "seriesSlug": "kagurabachi",
       "volume": 9,
@@ -12567,63 +12870,9 @@
       "source": "publisher"
     },
     {
-      "id": "r879",
-      "seriesSlug": "prince-freya",
-      "volume": 14,
-      "date": "2026-11-03",
-      "format": "physical",
-      "confirmed": true,
-      "source": "publisher"
-    },
-    {
-      "id": "r880",
-      "seriesSlug": "shiba-inu-rooms",
-      "volume": 2,
-      "date": "2026-11-03",
-      "format": "physical",
-      "confirmed": true,
-      "source": "publisher"
-    },
-    {
-      "id": "r881",
-      "seriesSlug": "skip-beat",
-      "volume": 52,
-      "date": "2026-11-03",
-      "format": "physical",
-      "confirmed": true,
-      "source": "publisher"
-    },
-    {
       "id": "r882",
       "seriesSlug": "super-psychic-policeman-chojo",
       "volume": 6,
-      "date": "2026-11-03",
-      "format": "physical",
-      "confirmed": true,
-      "source": "publisher"
-    },
-    {
-      "id": "r883",
-      "seriesSlug": "tamon-s-b-side",
-      "volume": 12,
-      "date": "2026-11-03",
-      "format": "physical",
-      "confirmed": true,
-      "source": "publisher"
-    },
-    {
-      "id": "r884",
-      "seriesSlug": "the-elusive-samurai",
-      "volume": 22,
-      "date": "2026-11-03",
-      "format": "physical",
-      "confirmed": true,
-      "source": "publisher"
-    },
-    {
-      "id": "r885",
-      "seriesSlug": "the-seaside-where-dragon-boys-dwell",
-      "volume": 1,
       "date": "2026-11-03",
       "format": "physical",
       "confirmed": true,
@@ -12657,36 +12906,9 @@
       "source": "publisher"
     },
     {
-      "id": "r889",
-      "seriesSlug": "albus-changes-the-world",
-      "volume": 1,
-      "date": "2026-11-10",
-      "format": "physical",
-      "confirmed": true,
-      "source": "publisher"
-    },
-    {
       "id": "r890",
       "seriesSlug": "hima-ten",
       "volume": 3,
-      "date": "2026-11-10",
-      "format": "physical",
-      "confirmed": true,
-      "source": "publisher"
-    },
-    {
-      "id": "r891",
-      "seriesSlug": "kakuriyo-bed-breakfast-for-spirits",
-      "volume": 12,
-      "date": "2026-11-10",
-      "format": "physical",
-      "confirmed": true,
-      "source": "publisher"
-    },
-    {
-      "id": "r892",
-      "seriesSlug": "mao",
-      "volume": 26,
       "date": "2026-11-10",
       "format": "physical",
       "confirmed": true,
@@ -12702,81 +12924,9 @@
       "source": "publisher"
     },
     {
-      "id": "r894",
-      "seriesSlug": "pok-mon-adventures-red-and-blue-deluxe-edition",
-      "volume": 1,
-      "date": "2026-11-10",
-      "format": "physical",
-      "confirmed": true,
-      "source": "publisher"
-    },
-    {
-      "id": "r895",
-      "seriesSlug": "seraph-of-the-end",
-      "volume": 35,
-      "date": "2026-11-10",
-      "format": "physical",
-      "confirmed": true,
-      "source": "publisher"
-    },
-    {
-      "id": "r896",
-      "seriesSlug": "the-marshal-king",
-      "volume": 2,
-      "date": "2026-11-10",
-      "format": "physical",
-      "confirmed": true,
-      "source": "publisher"
-    },
-    {
-      "id": "r897",
-      "seriesSlug": "after-god",
-      "volume": 10,
-      "date": "2026-11-17",
-      "format": "physical",
-      "confirmed": true,
-      "source": "publisher"
-    },
-    {
-      "id": "r898",
-      "seriesSlug": "assassin-s-creed-shadows-tales-of-iga",
-      "volume": 2,
-      "date": "2026-11-17",
-      "format": "physical",
-      "confirmed": true,
-      "source": "publisher"
-    },
-    {
       "id": "r899",
       "seriesSlug": "bug-ego",
       "volume": 3,
-      "date": "2026-11-17",
-      "format": "physical",
-      "confirmed": true,
-      "source": "publisher"
-    },
-    {
-      "id": "r900",
-      "seriesSlug": "centuria",
-      "volume": 4,
-      "date": "2026-11-17",
-      "format": "physical",
-      "confirmed": true,
-      "source": "publisher"
-    },
-    {
-      "id": "r901",
-      "seriesSlug": "hunter-x-hunter-3-in-1-edition",
-      "volume": 8,
-      "date": "2026-11-17",
-      "format": "physical",
-      "confirmed": true,
-      "source": "publisher"
-    },
-    {
-      "id": "r902",
-      "seriesSlug": "maid-to-skate",
-      "volume": 2,
       "date": "2026-11-17",
       "format": "physical",
       "confirmed": true,
@@ -12792,127 +12942,10 @@
       "source": "publisher"
     },
     {
-      "id": "r904",
-      "seriesSlug": "the-way-of-the-househusband",
-      "volume": 16,
-      "date": "2026-11-17",
-      "format": "physical",
-      "confirmed": true,
-      "source": "publisher"
-    },
-    {
-      "id": "r905",
-      "seriesSlug": "vagabond-definitive-edition",
-      "volume": 7,
-      "date": "2026-11-17",
-      "format": "physical",
-      "confirmed": true,
-      "source": "publisher"
-    },
-    {
       "id": "r906",
       "seriesSlug": "jojo-s-bizarre-adventure-part-7-steel-ball-run",
       "volume": 10,
       "date": "2026-11-24",
-      "format": "physical",
-      "confirmed": true,
-      "source": "publisher"
-    },
-    {
-      "id": "r907",
-      "seriesSlug": "the-ichinose-family-s-deadly-sins",
-      "volume": 1,
-      "date": "2026-11-24",
-      "format": "physical",
-      "confirmed": true,
-      "source": "publisher"
-    },
-    {
-      "id": "r908",
-      "seriesSlug": "the-ichinose-family-s-deadly-sins",
-      "volume": 2,
-      "date": "2026-11-24",
-      "format": "physical",
-      "confirmed": true,
-      "source": "publisher"
-    },
-    {
-      "id": "r909",
-      "seriesSlug": "the-ichinose-family-s-deadly-sins",
-      "volume": 3,
-      "date": "2026-11-24",
-      "format": "physical",
-      "confirmed": true,
-      "source": "publisher"
-    },
-    {
-      "id": "r910",
-      "seriesSlug": "the-ichinose-family-s-deadly-sins",
-      "volume": 4,
-      "date": "2026-11-24",
-      "format": "physical",
-      "confirmed": true,
-      "source": "publisher"
-    },
-    {
-      "id": "r911",
-      "seriesSlug": "the-ichinose-family-s-deadly-sins",
-      "volume": 5,
-      "date": "2026-11-24",
-      "format": "physical",
-      "confirmed": true,
-      "source": "publisher"
-    },
-    {
-      "id": "r912",
-      "seriesSlug": "the-ichinose-family-s-deadly-sins",
-      "volume": 6,
-      "date": "2026-11-24",
-      "format": "physical",
-      "confirmed": true,
-      "source": "publisher"
-    },
-    {
-      "id": "r913",
-      "seriesSlug": "bocchi-the-rock-comic-anthology",
-      "volume": 4,
-      "date": "2026-11-03",
-      "format": "physical",
-      "confirmed": true,
-      "source": "publisher"
-    },
-    {
-      "id": "r914",
-      "seriesSlug": "full-metal-panic-family",
-      "volume": 1,
-      "date": "2026-11-03",
-      "format": "physical",
-      "confirmed": true,
-      "source": "publisher"
-    },
-    {
-      "id": "r915",
-      "seriesSlug": "kindergarten-wars",
-      "volume": 5,
-      "date": "2026-11-03",
-      "format": "physical",
-      "confirmed": true,
-      "source": "publisher"
-    },
-    {
-      "id": "r916",
-      "seriesSlug": "two-a-m-at-the-dining-table",
-      "volume": 1,
-      "date": "2026-11-03",
-      "format": "physical",
-      "confirmed": true,
-      "source": "publisher"
-    },
-    {
-      "id": "r917",
-      "seriesSlug": "ascendance-of-a-bookworm-manga-part-2",
-      "volume": 10,
-      "date": "2026-11-10",
       "format": "physical",
       "confirmed": true,
       "source": "publisher"
@@ -12927,132 +12960,6 @@
       "source": "publisher"
     },
     {
-      "id": "r919",
-      "seriesSlug": "from-villainess-to-healer-i-know-the-cheat-to-change-my-fate",
-      "volume": 1,
-      "date": "2026-11-10",
-      "format": "physical",
-      "confirmed": true,
-      "source": "publisher"
-    },
-    {
-      "id": "r920",
-      "seriesSlug": "my-oh-my-atami-kun",
-      "volume": 4,
-      "date": "2026-11-10",
-      "format": "physical",
-      "confirmed": true,
-      "source": "publisher"
-    },
-    {
-      "id": "r921",
-      "seriesSlug": "battlefront-of-the-great-powers",
-      "volume": 2,
-      "date": "2026-11-24",
-      "format": "physical",
-      "confirmed": true,
-      "source": "publisher"
-    },
-    {
-      "id": "r922",
-      "seriesSlug": "clevatess-the-king-of-dark-beasts-the-baby-and-the-undead-hero",
-      "volume": 2,
-      "date": "2026-11-24",
-      "format": "physical",
-      "confirmed": true,
-      "source": "publisher"
-    },
-    {
-      "id": "r923",
-      "seriesSlug": "contract-sisters",
-      "volume": 1,
-      "date": "2026-11-24",
-      "format": "physical",
-      "confirmed": true,
-      "source": "publisher"
-    },
-    {
-      "id": "r924",
-      "seriesSlug": "egg-i-m-your-child",
-      "volume": 1,
-      "date": "2026-11-24",
-      "format": "physical",
-      "confirmed": true,
-      "source": "publisher"
-    },
-    {
-      "id": "r925",
-      "seriesSlug": "he-was-my-brother",
-      "volume": 1,
-      "date": "2026-11-24",
-      "format": "physical",
-      "confirmed": true,
-      "source": "publisher"
-    },
-    {
-      "id": "r926",
-      "seriesSlug": "honey-trap-shared-house",
-      "volume": 7,
-      "date": "2026-11-24",
-      "format": "physical",
-      "confirmed": true,
-      "source": "publisher"
-    },
-    {
-      "id": "r927",
-      "seriesSlug": "is-the-order-a-rabbit",
-      "volume": 6,
-      "date": "2026-11-24",
-      "format": "physical",
-      "confirmed": true,
-      "source": "publisher"
-    },
-    {
-      "id": "r928",
-      "seriesSlug": "isekai-samurai",
-      "volume": 4,
-      "date": "2026-11-24",
-      "format": "physical",
-      "confirmed": true,
-      "source": "publisher"
-    },
-    {
-      "id": "r929",
-      "seriesSlug": "izumi-and-the-dragon-encyclopedia",
-      "volume": 1,
-      "date": "2026-11-24",
-      "format": "physical",
-      "confirmed": true,
-      "source": "publisher"
-    },
-    {
-      "id": "r930",
-      "seriesSlug": "kakegurui-compulsive-gambler",
-      "volume": 20,
-      "date": "2026-11-24",
-      "format": "physical",
-      "confirmed": true,
-      "source": "publisher"
-    },
-    {
-      "id": "r931",
-      "seriesSlug": "laid-back-camp",
-      "volume": 18,
-      "date": "2026-11-24",
-      "format": "physical",
-      "confirmed": true,
-      "source": "publisher"
-    },
-    {
-      "id": "r932",
-      "seriesSlug": "let-this-grieving-soul-retire",
-      "volume": 11,
-      "date": "2026-11-24",
-      "format": "physical",
-      "confirmed": true,
-      "source": "publisher"
-    },
-    {
       "id": "r933",
       "seriesSlug": "liste-rouge",
       "volume": 2,
@@ -13062,71 +12969,8 @@
       "source": "publisher"
     },
     {
-      "id": "r934",
-      "seriesSlug": "love-at-the-city-s-edge-on-a-moonlit-night",
-      "volume": 1,
-      "date": "2026-11-24",
-      "format": "physical",
-      "confirmed": true,
-      "source": "publisher"
-    },
-    {
-      "id": "r935",
-      "seriesSlug": "magical-midlifer",
-      "volume": 3,
-      "date": "2026-11-24",
-      "format": "physical",
-      "confirmed": true,
-      "source": "publisher"
-    },
-    {
-      "id": "r936",
-      "seriesSlug": "moscow-2160",
-      "volume": 1,
-      "date": "2026-11-24",
-      "format": "physical",
-      "confirmed": true,
-      "source": "publisher"
-    },
-    {
-      "id": "r937",
-      "seriesSlug": "my-girlfriend-is-a-colossal-cutie",
-      "volume": 1,
-      "date": "2026-11-24",
-      "format": "physical",
-      "confirmed": true,
-      "source": "publisher"
-    },
-    {
-      "id": "r938",
-      "seriesSlug": "pink-habanero",
-      "volume": 6,
-      "date": "2026-11-24",
-      "format": "physical",
-      "confirmed": true,
-      "source": "publisher"
-    },
-    {
-      "id": "r939",
-      "seriesSlug": "shadows-house",
-      "volume": 12,
-      "date": "2026-11-24",
-      "format": "physical",
-      "confirmed": true,
-      "source": "publisher"
-    },
-    {
       "id": "r940",
       "seriesSlug": "super-ball-girls",
-      "volume": 5,
-      "date": "2026-11-24",
-      "format": "physical",
-      "confirmed": true,
-      "source": "publisher"
-    },
-    {
-      "id": "r941",
-      "seriesSlug": "sword-art-online-ordinal-scale",
       "volume": 5,
       "date": "2026-11-24",
       "format": "physical",
@@ -13143,45 +12987,9 @@
       "source": "publisher"
     },
     {
-      "id": "r943",
-      "seriesSlug": "the-guy-she-was-interested-in-wasn-t-a-guy-at-all",
-      "volume": 2,
-      "date": "2026-11-24",
-      "format": "physical",
-      "confirmed": true,
-      "source": "publisher"
-    },
-    {
       "id": "r944",
       "seriesSlug": "the-shiunji-family-children",
       "volume": 7,
-      "date": "2026-11-24",
-      "format": "physical",
-      "confirmed": true,
-      "source": "publisher"
-    },
-    {
-      "id": "r945",
-      "seriesSlug": "tougen-anki-legend-of-the-cursed-blood",
-      "volume": 6,
-      "date": "2026-11-24",
-      "format": "physical",
-      "confirmed": true,
-      "source": "publisher"
-    },
-    {
-      "id": "r946",
-      "seriesSlug": "tsubaki-chou-lonely-planet",
-      "volume": 13,
-      "date": "2026-11-24",
-      "format": "physical",
-      "confirmed": true,
-      "source": "publisher"
-    },
-    {
-      "id": "r947",
-      "seriesSlug": "witch-and-hound",
-      "volume": 1,
       "date": "2026-11-24",
       "format": "physical",
       "confirmed": true,
@@ -13206,14 +13014,752 @@
       "source": "publisher"
     },
     {
-      "id": "r950",
-      "seriesSlug": "witch-watch",
-      "volume": 20,
-      "date": "2026-11-24",
+      "id": "r951",
+      "seriesSlug": "a-star-brighter-than-the-sun",
+      "volume": 8,
+      "date": "2026-12-01",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r952",
+      "seriesSlug": "blue-exorcist",
+      "volume": 33,
+      "date": "2026-12-01",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r953",
+      "seriesSlug": "dandadan",
+      "volume": 22,
+      "date": "2026-12-01",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r954",
+      "seriesSlug": "ichi-the-witch",
+      "volume": 6,
+      "date": "2026-12-01",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r955",
+      "seriesSlug": "i-m-no-angel",
+      "volume": 3,
+      "date": "2026-12-01",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r956",
+      "seriesSlug": "kill-blue",
+      "volume": 10,
+      "date": "2026-12-01",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r957",
+      "seriesSlug": "otaku-vampire-s-love-bite",
+      "volume": 9,
+      "date": "2026-12-01",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r958",
+      "seriesSlug": "pink-candy-kiss",
+      "volume": 6,
+      "date": "2026-12-01",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r959",
+      "seriesSlug": "shinobi-undercover",
+      "volume": 4,
+      "date": "2026-12-01",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r960",
+      "seriesSlug": "the-bugle-call-song-of-war",
+      "volume": 10,
+      "date": "2026-12-01",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r961",
+      "seriesSlug": "vampire-knight-memories",
+      "volume": 11,
+      "date": "2026-12-01",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r962",
+      "seriesSlug": "fly-me-to-the-moon",
+      "volume": 34,
+      "date": "2026-12-08",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r963",
+      "seriesSlug": "minecraft-the-manga",
+      "volume": 8,
+      "date": "2026-12-08",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r964",
+      "seriesSlug": "moriarty-the-patriot",
+      "volume": 21,
+      "date": "2026-12-08",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r965",
+      "seriesSlug": "rai-rai-rai",
+      "volume": 6,
+      "date": "2026-12-08",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r966",
+      "seriesSlug": "rainbows-after-storms",
+      "volume": 13,
+      "date": "2026-12-08",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r967",
+      "seriesSlug": "tsumiki-ogami-s-not-so-ordinary-life",
+      "volume": 8,
+      "date": "2026-12-08",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r968",
+      "seriesSlug": "yakuza-vs-cat",
+      "volume": 1,
+      "date": "2026-12-08",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r969",
+      "seriesSlug": "cosmos",
+      "volume": 7,
+      "date": "2026-12-15",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r970",
+      "seriesSlug": "dragon-quest-the-adventure-of-dai",
+      "volume": 8,
+      "date": "2026-12-15",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r971",
+      "seriesSlug": "fool-night",
+      "volume": 11,
+      "date": "2026-12-15",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r972",
+      "seriesSlug": "haikyu-3-in-1-edition",
+      "volume": 11,
+      "date": "2026-12-15",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r973",
+      "seriesSlug": "magilumiere-magical-girls-inc",
+      "volume": 16,
+      "date": "2026-12-15",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r974",
+      "seriesSlug": "mission-yozakura-family",
+      "volume": 26,
+      "date": "2026-12-15",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r975",
+      "seriesSlug": "sakamoto-days",
+      "volume": 24,
+      "date": "2026-12-15",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r976",
+      "seriesSlug": "snowball-earth",
+      "volume": 10,
+      "date": "2026-12-15",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r977",
+      "seriesSlug": "trillion-game",
+      "volume": 11,
+      "date": "2026-12-22",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r978",
+      "seriesSlug": "zom-100-bucket-list-of-the-dead",
+      "volume": 21,
+      "date": "2026-12-22",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r979",
+      "seriesSlug": "bocchi-the-rock",
+      "volume": 8,
+      "date": "2026-12-01",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r980",
+      "seriesSlug": "meiji-era-master-and-servant-tungsten",
+      "volume": 1,
+      "date": "2026-12-01",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r981",
+      "seriesSlug": "trinity-seven",
+      "volume": 33,
+      "date": "2026-12-01",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r982",
+      "seriesSlug": "from-villainess-to-healer",
+      "volume": 1,
+      "date": "2026-12-08",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r983",
+      "seriesSlug": "isekai-tensei-recruited-to-another-world",
+      "volume": 9,
+      "date": "2026-12-08",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r984",
+      "seriesSlug": "my-quiet-blacksmith-life-in-another-world",
+      "volume": 5,
+      "date": "2026-12-08",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r985",
+      "seriesSlug": "re-zero-starting-life-in-another-world",
+      "volume": 30,
+      "date": "2026-12-08",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r986",
+      "seriesSlug": "a-pen-handcuffs-and-a-common-law-marriage",
+      "volume": 3,
+      "date": "2026-12-15",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r987",
+      "seriesSlug": "after-school-duty",
+      "volume": 1,
+      "date": "2026-12-15",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r988",
+      "seriesSlug": "ako-and-bambi",
+      "volume": 8,
+      "date": "2026-12-15",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r989",
+      "seriesSlug": "alma-chan-wants-to-be-a-family",
+      "volume": 1,
+      "date": "2026-12-15",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r990",
+      "seriesSlug": "battle-royale-deluxe-edition",
+      "volume": 3,
+      "date": "2026-12-15",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r991",
+      "seriesSlug": "beneath-the-fur",
+      "volume": 2,
+      "date": "2026-12-15",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r992",
+      "seriesSlug": "bocchi-the-rock",
+      "volume": 4,
+      "date": "2026-12-15",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r993",
+      "seriesSlug": "bungo-stray-dogs",
+      "volume": 14,
+      "date": "2026-12-15",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r994",
+      "seriesSlug": "d-n-angel-new-edition",
+      "volume": 4,
+      "date": "2026-12-15",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r995",
+      "seriesSlug": "deep-sea-aquarium-magmell",
+      "volume": 2,
+      "date": "2026-12-15",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r996",
+      "seriesSlug": "futari-switch",
+      "volume": 4,
+      "date": "2026-12-15",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r997",
+      "seriesSlug": "gabriel-dropout",
+      "volume": 16,
+      "date": "2026-12-15",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r998",
+      "seriesSlug": "gusts-and-beats",
+      "volume": 1,
+      "date": "2026-12-15",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r999",
+      "seriesSlug": "hand-in-hand-with-mu-chan-lessons-from-my-autistic-daughter",
+      "volume": 2,
+      "date": "2026-12-15",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r1000",
+      "seriesSlug": "handyman-saitou-in-another-world",
+      "volume": 10,
+      "date": "2026-12-15",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r1001",
+      "seriesSlug": "hirano-and-kagiura",
+      "volume": 6,
+      "date": "2026-12-15",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r1002",
+      "seriesSlug": "i-don-t-know-which-is-love",
+      "volume": 6,
+      "date": "2026-12-15",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r1003",
+      "seriesSlug": "i-m-that-monster-girl-you-once-helped-out-a-middle-aged-teacher-finds-unexpected-popularity-in-another-world",
+      "volume": 1,
+      "date": "2026-12-15",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r1004",
+      "seriesSlug": "love-me-to-my-core",
+      "volume": 1,
+      "date": "2026-12-15",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r1005",
+      "seriesSlug": "once-upon-a-witch-s-death",
+      "volume": 3,
+      "date": "2026-12-15",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r1006",
+      "seriesSlug": "playing-death-games-to-put-food-on-the-table",
+      "volume": 2,
+      "date": "2026-12-15",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r1007",
+      "seriesSlug": "seeds-of-anxiety",
+      "volume": 2,
+      "date": "2026-12-15",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r1008",
+      "seriesSlug": "shigahime",
+      "volume": 1,
+      "date": "2026-12-15",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r1009",
+      "seriesSlug": "sinful-is-the-angel-who-loves",
+      "volume": 1,
+      "date": "2026-12-15",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r1010",
+      "seriesSlug": "spice-and-wolf-collector-s-edition",
+      "volume": 4,
+      "date": "2026-12-15",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r1011",
+      "seriesSlug": "stomp-kick-love",
+      "volume": 5,
+      "date": "2026-12-15",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r1012",
+      "seriesSlug": "strategic-lovers",
+      "volume": 6,
+      "date": "2026-12-15",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r1013",
+      "seriesSlug": "studio-cabana",
+      "volume": 1,
+      "date": "2026-12-15",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r1014",
+      "seriesSlug": "super-string-marco-polo-s-travel-to-the-multiverse",
+      "volume": 4,
+      "date": "2026-12-15",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r1015",
+      "seriesSlug": "takahashi-from-the-bike-shop",
+      "volume": 5,
+      "date": "2026-12-15",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r1016",
+      "seriesSlug": "the-bubble-love-of-the-mermaid",
+      "volume": 2,
+      "date": "2026-12-15",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r1017",
+      "seriesSlug": "the-demons-are-planning-something-good",
+      "volume": 3,
+      "date": "2026-12-15",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r1018",
+      "seriesSlug": "the-purple-clavel-they-took-everything-so-i-ve-bloomed-once-more-as-a-villainous-femme-fatale",
+      "volume": 1,
+      "date": "2026-12-15",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r1019",
+      "seriesSlug": "the-reincarnated-devil-s-plot-for-raising-the-ultimate-hero",
+      "volume": 1,
+      "date": "2026-12-15",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r1020",
+      "seriesSlug": "the-saga-of-tanya-the-evil",
+      "volume": 29,
+      "date": "2026-12-15",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r1021",
+      "seriesSlug": "the-war-of-greedy-witches",
+      "volume": 6,
+      "date": "2026-12-15",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r1022",
+      "seriesSlug": "then-shall-i-kill-in-your-stead",
+      "volume": 2,
+      "date": "2026-12-15",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r1023",
+      "seriesSlug": "toilet-bound-hanako-kun",
+      "volume": 25,
+      "date": "2026-12-15",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r1024",
+      "seriesSlug": "touge-oni-primal-gods-in-ancient-times",
+      "volume": 8,
+      "date": "2026-12-15",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r1025",
+      "seriesSlug": "triage-x",
+      "volume": 30,
+      "date": "2026-12-15",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r1026",
+      "seriesSlug": "twilight-vessel-gods",
+      "volume": 1,
+      "date": "2026-12-15",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r1027",
+      "seriesSlug": "bel-blatt-deluxe-edition",
+      "volume": 7,
+      "date": "2026-12-15",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r1028",
+      "seriesSlug": "what-does-the-fox-say",
+      "volume": 2,
+      "date": "2026-12-15",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r1029",
+      "seriesSlug": "witches-can-t-be-collared",
+      "volume": 1,
+      "date": "2026-12-15",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r1030",
+      "seriesSlug": "yamada-s-class-diary",
+      "volume": 1,
+      "date": "2026-12-15",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r1031",
+      "seriesSlug": "your-castle-s-little-helper-please-feed-me-i-ll-work",
+      "volume": 1,
+      "date": "2026-12-15",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r1032",
+      "seriesSlug": "divine-incursions",
+      "volume": 3,
+      "date": "2026-12-22",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r1033",
+      "seriesSlug": "wonder-boy",
+      "volume": 3,
+      "date": "2026-12-29",
       "format": "physical",
       "confirmed": true,
       "source": "publisher"
     }
   ],
-  "generatedAt": "2026-11-24T00:39:00.702Z"
+  "generatedAt": "2026-12-01T03:38:54.368Z"
 }
