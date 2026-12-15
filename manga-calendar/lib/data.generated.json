@@ -13759,7 +13759,25 @@
       "format": "physical",
       "confirmed": true,
       "source": "publisher"
+    },
+    {
+      "id": "r1034",
+      "seriesSlug": "wash-it-all-away",
+      "volume": 12,
+      "date": "2027-04-01",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
+    },
+    {
+      "id": "r1035",
+      "seriesSlug": "always-a-catch",
+      "volume": 10,
+      "date": "2027-04-01",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
     }
   ],
-  "generatedAt": "2026-12-01T03:38:54.368Z"
+  "generatedAt": "2026-12-15T10:39:37.129Z"
 }
