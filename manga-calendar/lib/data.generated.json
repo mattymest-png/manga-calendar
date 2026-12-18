@@ -13777,7 +13777,16 @@
       "format": "physical",
       "confirmed": true,
       "source": "publisher"
+    },
+    {
+      "id": "r1036",
+      "seriesSlug": "the-angel-next-door-spoils-me-rotten-manga",
+      "volume": 6,
+      "date": "2027-03-01",
+      "format": "physical",
+      "confirmed": true,
+      "source": "publisher"
     }
   ],
-  "generatedAt": "2026-12-15T10:39:37.129Z"
+  "generatedAt": "2026-12-18T18:00:46.569Z"
 }
